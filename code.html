@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login b</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background: linear-gradient(135deg,#667eea,#764ba2);
+}
+
+.login-box{
+  width:350px;
+  padding:40px;
+  background:#ffffff;
+  border-radius:20px;
+  box-shadow:0 15px 30px rgba(0,0,0,0.2);
+  text-align:center;
+}
+
+.login-box h2{
+  margin-bottom:20px;
+  color:#333;
+}
+
+.input-box{
+  margin-bottom:15px;
+}
+
+.input-box input{
+  width:100%;
+  padding:12px;
+  border:none;
+  outline:none;
+  border-radius:10px;
+  background:#f1f1f1;
+  transition:0.3s;
+}
+
+.input-box input:focus{
+  background:#e0e0ff;
+}
+
+button{
+  width:100%;
+  padding:12px;
+  border:none;
+  border-radius:10px;
+  background:#667eea;
+  color:white;
+  font-size:16px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+button:hover{
+  background:#5a67d8;
+}
+
+.message{
+  margin-top:15px;
+  font-size:14px;
+  color:green;
+}
+</style>
+</head>
+
+<body>
+
+<div class="login-box">
+  <h2>ចុសឈ្មោះធ្វើសង្សា😊🧃</h2>
+  <h4>សូមចុចពីដង់</h4>
+  <div class="input-box">
+    <input type="text" id="username" placeholder="Username">
+  </div>
+
+  <div class="input-box">
+    <input type="password" id="password" placeholder="Password">
+  </div>
+
+  <button onclick="login()"> ចុសឈ្មោះ</button>
+
+  <div class="message" id="msg"></div>
+</div>
+
+<script>
+function login(){
+  var user = document.getElementById("username").value;
+  var pass = document.getElementById("password").value;
+
+  // កំណត់ Username និង Password ត្រឹមត្រូវ
+  if(user === "gmail.com" && pass === "1234"){
+      document.getElementById("msg").innerHTML = "Login Success!";
+  }else{
+      document.getElementById("msg").innerHTML = "Wrong! But redirecting...";
+  }
+  // ទោះត្រូវឬខុស ក៏ចូលទៅ YouTube
+  setTimeout(function(){
+      window.location.href = "https://youtu.be/_nsvgVJsWb0?si=74bO1ge1W47-I8mc";
+  },1500);
+}
+</script>
+
+</body>
+</html>
